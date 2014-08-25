@@ -33,8 +33,10 @@ To push updates, use the following in order:
 - git status 
 - git commit -m "some comment" (be as explicit as possible)
 - git push (login required) 
-- git tag v[Major].[Minor].[MainTask].[SubTask] 
+- git tag [Major].[Minor].[NewPush] (*see note below) 
 - git push --tags (login required)
+
+*NB: every push you do in a day (recommended to push your working code at least once a day to avoid conflicts), please increment the version tag. We an discuss when to increment the Minor and Major values.
 
 Setting your branch to exactly match the remote branch can be done in two steps:
 
