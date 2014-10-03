@@ -31,7 +31,7 @@ To push updates, use the following in order:
 - git status
 - git add -A 
 - git status 
-- git commit -m "some comment" (be as explicit as possible)
+- git commit -m "[Name of the GitHub issue]" -m "Issue#[IssueId]" -m "Some additional message if you need" (be as explicit as possible, the last part is not mandatory but appreciated)
 - git push (login required) 
 - git tag v[Major].[Minor].[NewPush] (*see note below) 
 - git push --tags (login required)
