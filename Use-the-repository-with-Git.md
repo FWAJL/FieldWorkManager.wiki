@@ -50,3 +50,9 @@ If you want to save your current branch's state before doing this (just in case)
 - git branch my-saved-work
 
 See here for more info: http://stackoverflow.com/questions/1628088/how-to-reset-my-local-repository-to-be-just-like-the-remote-repository-head
+
+### Branching
+When you are working on a task or several tasks of the same milestone, you need to create a branch for the work you'll do.
+It will create a mirror of the DEV branch on which you'll do changes.
+
+git switch
