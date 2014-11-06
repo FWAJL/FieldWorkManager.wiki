@@ -9,6 +9,7 @@ To create the feature branch, please follow the work flow below:
 Do your coding and when you are done, follow the usual git commit flow:
 
 `git add -A`
+
 `git commit -m "Issue#ID" -m "Comment #1" -m "Comment #2" -m ...`
 
 On the first push on this branch, you need to run this instead of just git push: 
